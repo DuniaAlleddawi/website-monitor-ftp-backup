@@ -97,19 +97,24 @@ Everything is recorded in a log file for later review.
 
 ```
 website-monitor-ftp-backup/
-├── main.py                        # Main application
-├── requirements.txt               # Python dependencies
-├── backups/                       # Generated ZIP backups
-├── logs/                          # monitor.log
-├── architecture.png               # Architecture diagram
-├── workflow.png                   # Workflow diagram
-├── apache_running.png             # Screenshot: Apache running
-├── website_up.png                 # Screenshot: website UP
-├── website_down_terminal.png      # Screenshot: website DOWN
-├── ftp_server_running.png         # Screenshot: FTP server running
-├── ftp_uploaded_backup.png        # Screenshot: uploaded backups
-├── gmail_backup_confirmation.png  # Screenshot: backup email
-├── gmail_down_alert.png           # Screenshot: down alert email
+├── backups/                          # Generated ZIP backups
+│   ├── backup_2026-07-02_13-04-29.zip
+│   ├── backup_2026-07-02_13-13-37.zip
+│   └── backup_2026-07-04_17-27-53.zip
+├── logs/
+│   ├── monitor.log                   # Application log
+│   └── monitor.log.txt               # Log copy (text format)
+├── main.py                           # Main application
+├── requirements.txt                  # Python dependencies
+├── architecture.png                  # Architecture diagram
+├── workflow.png                      # Workflow diagram
+├── apache_running.png                # Screenshot: Apache running
+├── website_up.png                    # Screenshot: website UP
+├── website_down_terminal.png         # Screenshot: website DOWN
+├── ftp_server_running.png            # Screenshot: FTP server running
+├── ftp_uploaded_backup.png           # Screenshot: uploaded backups
+├── gmail_backup_confirmation.png     # Screenshot: backup email
+├── gmail_down_alert.png              # Screenshot: down alert email
 ├── LICENSE
 └── README.md
 ```
